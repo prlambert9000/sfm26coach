@@ -1,0 +1,106 @@
+{
+  "activity_id": 21016535349,
+  "avg_cadence_spm": null,
+  "avg_hr": 151.0,
+  "avg_pace": "8:51/mi",
+  "avg_power_w": 234.4,
+  "calories": 555.0,
+  "date": "2026-11-15",
+  "date_heading": "November 15, 2026",
+  "description": "",
+  "distance_mi": 4.904,
+  "elapsed_time_s": 2610,
+  "elevation_gain_ft": 557.1,
+  "fetched_at": "2026-11-17T10:58:05Z",
+  "hr_zones": [
+    {
+      "max": 116,
+      "min": 0,
+      "time_s": 0.0
+    },
+    {
+      "max": 144,
+      "min": 117,
+      "time_s": 537.0
+    },
+    {
+      "max": 158,
+      "min": 145,
+      "time_s": 1579.0
+    },
+    {
+      "max": 173,
+      "min": 159,
+      "time_s": 490.0
+    },
+    {
+      "max": -1,
+      "min": 174,
+      "time_s": 0.0
+    }
+  ],
+  "laps": [
+    {
+      "avg_cadence_spm": null,
+      "avg_hr": 151.0,
+      "distance_m": 7893.0,
+      "distance_mi": 4.904,
+      "elapsed_time_s": 2610,
+      "elev_gain_ft": 557.1,
+      "lap_index": 0,
+      "max_hr": 165.0,
+      "moving_time_s": 2610,
+      "name": "Lap 0",
+      "pace": "8:52"
+    }
+  ],
+  "max_hr": 165.0,
+  "moving_time_s": 2606,
+  "name": "Morning Run",
+  "splits": [
+    {
+      "avg_hr": 144.14792899408283,
+      "distance_mi": 1.0,
+      "elev_diff_ft": -89.2,
+      "mile": 1,
+      "moving_time_s": 512,
+      "pace": "8:32"
+    },
+    {
+      "avg_hr": 156.3181818181818,
+      "distance_mi": 1.0,
+      "elev_diff_ft": 303.8,
+      "mile": 2,
+      "moving_time_s": 625,
+      "pace": "10:25"
+    },
+    {
+      "avg_hr": 143.6986027944112,
+      "distance_mi": 1.001,
+      "elev_diff_ft": -279.5,
+      "mile": 3,
+      "moving_time_s": 501,
+      "pace": "8:20"
+    },
+    {
+      "avg_hr": 153.4616935483871,
+      "distance_mi": 1.0,
+      "elev_diff_ft": -15.1,
+      "mile": 4,
+      "moving_time_s": 497,
+      "pace": "8:17"
+    },
+    {
+      "avg_hr": 156.58848614072494,
+      "distance_mi": 0.903,
+      "elev_diff_ft": 86.6,
+      "mile": 5,
+      "moving_time_s": 471,
+      "pace": "8:42"
+    }
+  ],
+  "start_local": "2026-11-15T08:38:58Z",
+  "strava_url": "https://www.strava.com/activities/21016535349",
+  "suffer_score": 90.0,
+  "type": "Run"
+}

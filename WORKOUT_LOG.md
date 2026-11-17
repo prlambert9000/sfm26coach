@@ -1073,3 +1073,19 @@
 - **Strava sidecar:** `strava/activities/20948852966.json`
 - **Knee Status:** (pending — update after reviewing)
 - **Notes:** Auto-logged from Strava. Awaiting athlete feedback.
+
+## November 15, 2026
+
+- **Workout:** Morning Run
+- **Type:** Run
+- **Distance:** 4.90 mi
+- **Time:** 43:26
+- **Avg Pace:** 8:51/mi
+- **Elevation Gain:** 557 ft
+- **Avg Heart Rate:** 151 bpm (max 165)
+- **Avg Cadence:** N/A
+- **Splits:** 8:32, 10:25, 8:20, 8:17, 8:42
+- **Relative Effort:** 90.0
+- **Strava sidecar:** `strava/activities/21016535349.json`
+- **Knee Status:** (pending — update after reviewing)
+- **Notes:** Auto-logged from Strava. Awaiting athlete feedback.
