@@ -1089,3 +1089,19 @@
 - **Strava sidecar:** `strava/activities/21016535349.json`
 - **Knee Status:** (pending — update after reviewing)
 - **Notes:** Auto-logged from Strava. Awaiting athlete feedback.
+
+## December 25, 2026
+
+- **Workout:** Afternoon Run
+- **Type:** Run
+- **Distance:** 4.89 mi
+- **Time:** 50:59
+- **Avg Pace:** 10:26/mi
+- **Elevation Gain:** 541 ft
+- **Avg Heart Rate:** 136 bpm (max 155)
+- **Avg Cadence:** N/A
+- **Splits:** 9:05, 11:30, 10:27, 10:59, 10:07
+- **Relative Effort:** 53.0
+- **Strava sidecar:** `strava/activities/21468113080.json`
+- **Knee Status:** (pending — update after reviewing)
+- **Notes:** Auto-logged from Strava. Awaiting athlete feedback.
